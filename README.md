@@ -1,44 +1,34 @@
+Simple Calculator Using C
 
-#include <stdio.h>
+About the Project
 
-int main()
-{
-    int a, b;
-    char op;
+This is my first programming project developed using C language.
 
-    printf("Enter first number: ");
-    scanf("%d", &a);
+Objective
 
-    printf("Enter operator (+, -, *, /): ");
-    scanf(" %c", &op);
+To perform basic mathematical calculations using a simple calculator.
 
-    printf("Enter second number: ");
-    scanf("%d", &b);
+Features
 
-    switch(op)
-    {
-        case '+':
-            printf("Result = %d", a + b);
-            break;
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Division by zero validation
 
-        case '-':
-            printf("Result = %d", a - b);
-            break;
+Technologies Used
 
-        case '*':
-            printf("Result = %d", a * b);
-            break;
+- C Programming
+- VS Code
 
-        case '/':
-            if(b != 0)
-                printf("Result = %.2f", (float)a / b);
-            else
-                printf("Division by zero is not allowed");
-            break;
+Concepts Used
 
-        default:
-            printf("Invalid operator");
-    }
+- Variables
+- Input and Output
+- Switch Statement
+- If-Else
+- Arithmetic Operators
 
-    return 0;
-}
+Author
+
+B.Tech 1st Year – Computer Science and Data Science Student
